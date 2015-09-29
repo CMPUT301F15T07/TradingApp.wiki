@@ -1,5 +1,9 @@
-Titles:
+# Recarded
+### Developed by SherpaStephen Ltd. 
 
-Team Names:
+### Concept:
+A card-trading application that lets users trade cards between each other.
 
-Trading object of choice:
+### Prototyping:
+https://app.atomic.io/projects/168d37-recarded
+
