@@ -9,4 +9,5 @@ In here, the following information will be presented:
 Please contribute to the wiki! 
 
 Thanks,
-SherpaSteven Ltd.
+
+SherpaStephen Ltd.
