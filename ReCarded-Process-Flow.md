@@ -1,11 +1,11 @@
 # ReCarded Process Flow
 ## Main Page
->
 
-Relevant Stories:
-> 
 
 ## Profile Page
+
+#### Relevant Stories
+>US02.04.01 As an owner or borrower, I will have a profile where by my contact information and city are recorded.
 
 
 ## Personal Inventory Page
@@ -32,6 +32,14 @@ Relevant Stories:
 
 ## Friends Page 
 
+#### Relevant Stories
+>US02.01.01 As an owner, I want to track people I know. Adding a textual username should be enough.
+
+>US02.02.01 As an owner, I want to add friends
+
+>US02.03.01 As an owner, I want to remove friends
+
+>US02.05.01 As an owner or borrower, I will be able to view the profile of anyone I know of including friends.
 
 ## Friend Inventory Page
 
