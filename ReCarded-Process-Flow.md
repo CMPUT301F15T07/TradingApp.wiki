@@ -10,7 +10,7 @@ Relevant Stories:
 
 ## Personal Inventory Page
 
-Relevant Stories
+#### Relevant Stories
 >US01.01.01 As an owner, I want to remove, edit, or add an item to my inventory that I want to share. It will have a name, quantity, quality, category, if I want to share it with others, and comments.
 
 >US01.02.01 As an owner, I want to view my inventory and its details.
