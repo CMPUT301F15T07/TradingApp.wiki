@@ -1,0 +1,64 @@
+#Meeting Minutes
+
+##October 5, 2015
+Anson, Jake, Josh, Elias, Salim, Aaron
+
+Discussion on whether we should allow borrowing in addition to trading?
+	Stories seem to support borrowing, but lending cards doesn't make sense
+	Need to confirm that requirements dont mandate borrowing
+
+Went over the UI design
+	Need To Add:
+		Trade instance activity
+		Configuration activity (offline viewing, making trades. Enable downloading of images)
+	
+How will people chat/ coordinate to trade?
+	Add a trade dialog/ messaging system to a trade activity
+
+What picture to put in the item page? Real Picture/ stock picture
+	Album would be ideal, could combine images from multiple sources (online/ taken on phone)
+
+Project Actors:
+	Cards
+	Inventory
+	Users -> User, Friends
+	Profile
+	Photograph
+
+Card Categories:
+	Magic The Gathering
+	Pokemon
+	Yu-Gi-Oh
+	Digimon
+	Sports
+	Steam Trading Card
+	Cards Against Humanity
+	Super Fight
+	Animal Crossing
+	Shrek Trading Cards
+
+TODO:
+	Elias: write requirements test cases for "browse search inventories of friends photograph of items"
+	Aaron: write requirements test cases for "trade with friends"
+	Jake: write requirements test cases for "offline behaviour and configuration"
+	Josh: write requirements test cases for "inventory"
+	Salim: write requirements test cases for "friends"
+	Anson: finish UI prototyping
+
+
+##October 5, 2015
+Steven, Aaron, Salim, Jake, Anson, Josh, Elias
+
+Standup
+	Joshua: did first section of requirements, will start on UML for next week
+	Anson: did the wiki, user stories, UI. working on UML next.
+	Jake: started on rough jUnit tests. working on UML next.
+	Salim: working on user test cases. working on UML and merging test cases
+	Aaron: working on test cases for trading with friends. will review UI changes and give feedback
+	
+Dont need to test gui for project part 2, will test in part 4
+
+Trade UI will have separate "accept", "decline", and "counteroffer" buttons.
+
+Should we make custom currency based off of "Black Lotus"?
+	1 Goblin Guide = 0.00008 BL???
