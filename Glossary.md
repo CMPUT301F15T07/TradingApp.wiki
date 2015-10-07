@@ -6,14 +6,14 @@ Project Actors:
 	Photograph
 	System
 
-Magic the Gathering : http://archive.wizards.com/Magic/tcg/article.aspx?x=magic/rules
-Pokemon: http://www.pokemon.com/us/pokemon-tcg/rules
-YuGiOh: http://www.yugioh-card.com/en/rulebook/
-Digimon:http://digimon.wikia.com/wiki/Digi-Battle_Card_Game
-Steam Trading Cards : http://steamcommunity.com/tradingcards
-Neopets: http://www.neopets.com/tcg/rulebook.phtml
-Amiibo Cards: http://animal-crossing.com/amiibo-cards/#
-Shrek Trading Cards: 
+* Magic the Gathering : http://archive.wizards.com/Magic/tcg/article.aspx?x=magic/rules
+* Pokemon: http://www.pokemon.com/us/pokemon-tcg/rules
+* YuGiOh: http://www.yugioh-card.com/en/rulebook/
+* Digimon:http://digimon.wikia.com/wiki/Digi-Battle_Card_Game
+* Steam Trading Cards : http://steamcommunity.com/tradingcards
+* Neopets: http://www.neopets.com/tcg/rulebook.phtml
+* Amiibo Cards: http://animal-crossing.com/amiibo-cards/#
+* Shrek Trading Cards: 
 
 # Information About Trading Cards
 * [PSA Card Grading Standard](http://www.psacard.com/Services/PSAGradingStandards/)
