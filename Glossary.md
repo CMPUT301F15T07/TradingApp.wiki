@@ -1,3 +1,11 @@
+Project Actors:
+	Cards
+	Inventory
+	Users -> User, Friends
+	Profile
+	Photograph
+	System
+
 Magic the Gathering : http://archive.wizards.com/Magic/tcg/article.aspx?x=magic/rules
 Pokemon: http://www.pokemon.com/us/pokemon-tcg/rules
 YuGiOh: http://www.yugioh-card.com/en/rulebook/
