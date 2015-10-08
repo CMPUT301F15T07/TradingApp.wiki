@@ -15,7 +15,7 @@ Additionally, the PDF for each artboard can be seen in /assets/artboards/recarde
 #### Sample storyboard sequence:
 The process is constructed for accepting a 'trade' between two users. The process is also outlined in the artboards through atomic.io.
 
-The detail flow will be produced here - but the artboard can be followed by following the instructions presented here:
+The detail flow will be produced here. Although the designs are presented here, the interactive storyboard is accessible by following the instructions presented here:
 
 1. From the ReCarded inventory menu (seen when you enter the application), recognise the 'Trades' option has (3) notifications opened. 
 2. Click on the 'Trades' tap on the header. From there you should be able to enter the trades tab.
@@ -24,4 +24,5 @@ The detail flow will be produced here - but the artboard can be followed by foll
 5. You are sent back to the main trading page. You can see that the trade was accepted to the date specified. Click on the trade again to see the result.
 6. You can recognise that the trade is accepted between the two cards. Also, any actions have also been disabled on this page. Press back to return to the trade menu.
 
- 
+ ![Inventory](http://i.imgur.com/uFGw7zF.png)
+![Trade Selected](http://imgur.com/hemzJSK)
