@@ -24,5 +24,8 @@ The detail flow will be produced here. Although the designs are presented here, 
 5. You are sent back to the main trading page. You can see that the trade was accepted to the date specified. Click on the trade again to see the result.
 6. You can recognise that the trade is accepted between the two cards. Also, any actions have also been disabled on this page. Press back to return to the trade menu.
 
- ![Inventory](http://i.imgur.com/uFGw7zF.png)
-![Trade Selected](http://imgur.com/hemzJSK)
+![Inventory](http://i.imgur.com/uFGw7zF.png)
+![](http://i.imgur.com/MLh9uXC.png)
+![](http://i.imgur.com/hemzJSK.png)
+![](http://i.imgur.com/7sbQOFL.png)
+![](http://i.imgur.com/FIU9MzN.png)
