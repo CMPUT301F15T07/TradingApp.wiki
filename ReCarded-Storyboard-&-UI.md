@@ -11,6 +11,7 @@ Additionally, the PDF for each artboard can be seen in /assets/artboards/recarde
 
 #### Comments:
 * The process flow is separated into three sections - first, inventory; second, trades; third, friends list. For the inventory, users can see, and edit their own items. Additionally, they can add their own items as well. For the trades list, users can check updates for their trades, as well as start new ones (the process flow is described for this process). Finally, users can add their friends as well as see their friends' inventories and location. Other details are provided on the artboards but are omitted here.
+* The dotted hamburger symbol on the top right will include both changing profile information as well as settings - however, because we can only choose one action in Atomic.io, the inventory page symbol links to the profile while the other symbols lead to the settings. This methodology will change once the final project is reached.
 
 #### Sample storyboard sequence:
 The process is constructed for accepting a 'trade' between two users. The process is also outlined in the artboards through atomic.io.
