@@ -27,6 +27,6 @@ The detail flow will be produced here. Although the designs are presented here, 
 
 ![Inventory](http://i.imgur.com/uFGw7zF.png)
 ![](http://i.imgur.com/MLh9uXC.png)
-![](http://i.imgur.com/hemzJSK.png)
+![](http://i.imgur.com/98LlMVk.png)
 ![](http://i.imgur.com/7sbQOFL.png)
 ![](http://i.imgur.com/FIU9MzN.png)
