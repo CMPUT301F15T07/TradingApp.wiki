@@ -8,9 +8,10 @@
 	Email
 
 ###Inventory
+####User case US01.01.01/US01.05.01
 
-//User case	US01.01.01/US01.05.01
-public void testUS010101(){
+    //User case	US01.01.01/US01.05.01
+    public void testUS010101(){
 	Inventory inventory = new Inventory();
 
 	//User decides to create a new card from their
