@@ -1,4 +1,4 @@
-## RECARDED STORYBOARD FOR PROJECT PART 2
+## SSCTE STORYBOARD FOR PROJECT PART 2
 
 #### Requirements:
 Diagram the layout of your main user interface and major dialogs, with comments describing the important elements. Also, provide one storyboard sequence for a non-trivial but coherent scenario of using your application, with transitions between different states of the user interface, caused by the user manipulating the controls or providing input. Enter this information in your team wiki.
@@ -18,15 +18,15 @@ The process is constructed for accepting a 'trade' between two users. The proces
 
 The detail flow will be produced here. Although the designs are presented here, the interactive storyboard is accessible by following the instructions presented here:
 
-1. From the ReCarded inventory menu (seen when you enter the application), recognise the 'Trades' option has (3) notifications opened. 
+1. From the SSCTE inventory menu (seen when you enter the application), recognise the 'Trades' option has (3) notifications opened. 
 2. Click on the 'Trades' tap on the header. From there you should be able to enter the trades tab.
 3. Click on the first trade, between yourself and Barack Obama.
 4. You can recognise that Barack Obama has started a counteroffer - putting his Black Lotus up for trade with your Donkey Kong. For now, simply accept the offer.
 5. You are sent back to the main trading page. You can see that the trade was accepted to the date specified. Click on the trade again to see the result.
 6. You can recognise that the trade is accepted between the two cards. Also, any actions have also been disabled on this page. Press back to return to the trade menu.
 
-![Inventory](http://i.imgur.com/uFGw7zF.png)
-![](http://i.imgur.com/MLh9uXC.png)
+![Inventory](http://i.imgur.com/CxalO8c.png)
+![](http://i.imgur.com/eYp6eKI.png)
 ![](http://i.imgur.com/98LlMVk.png)
-![](http://i.imgur.com/7sbQOFL.png)
+![](http://i.imgur.com/IC6vo6g.png)
 ![](http://i.imgur.com/FIU9MzN.png)
