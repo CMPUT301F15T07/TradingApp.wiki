@@ -1,4 +1,4 @@
-# ReCarded WIKI
+# SSCTE WIKI
 
 In here, the following information will be presented:
 * Project stories
