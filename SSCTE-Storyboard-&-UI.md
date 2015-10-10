@@ -16,6 +16,8 @@ Additionally, the PDF for each artboard can be seen in /assets/artboards/recarde
 #### Sample storyboard sequence:
 The process is constructed for accepting a 'trade' between two users. The process is also outlined in the artboards through atomic.io.
 
+**It is recommended that you visit atomic.io and follow these instructions on another page - being able to interact with the UI as part of the storyboard is ultimately a more effective experience.**
+
 The detail flow will be produced here. Although the designs are presented here, the interactive storyboard is accessible by following the instructions presented here:
 
 First, from the SSCTE inventory menu (seen when you enter the application), recognise the 'Trades' option has (3) notifications opened. 
