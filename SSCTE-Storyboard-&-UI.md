@@ -22,23 +22,23 @@ The detail flow will be produced here. Although the designs are presented here, 
 
 First, from the SSCTE inventory menu (seen when you enter the application), recognise the 'Trades' option has (3) notifications opened. 
 
-![Inventory](http://i.imgur.com/0gvFrLu.png)
+![Inventory](http://i.imgur.com/QmW2kPN.jpg)
 
 Next, click on the 'Trades' tap on the header. From there you should be able to enter the trades tab. 
 
-![](http://i.imgur.com/eYp6eKI.png)
+![](http://i.imgur.com/js5mm3y.jpg)
 
 Next, click on the first trade, between yourself and Barack Obama. 
 
-![](http://i.imgur.com/98LlMVk.png)
+![](http://i.imgur.com/RPpho34.jpg)
 
 Next, you can recognise that Barack Obama has started a counteroffer - putting his Black Lotus up for trade with your Donkey Kong. For now, simply accept the offer. 
 
-![](http://i.imgur.com/IC6vo6g.png)
+![](http://i.imgur.com/lVI3ZqQ.jpg)
 
 Next, you are sent back to the main trading page. You can see that the trade was accepted to the date specified. Click on the trade again to see the result. 
 
-![](http://i.imgur.com/FIU9MzN.png)
+![](http://i.imgur.com/jpB0cTZ.jpg)
 
 Finally, you can recognise that the trade is accepted between the two cards. Also, any actions have also been disabled on this page. Press back to return to the trade menu.
 
