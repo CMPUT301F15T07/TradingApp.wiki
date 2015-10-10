@@ -18,12 +18,26 @@ The process is constructed for accepting a 'trade' between two users. The proces
 
 The detail flow will be produced here. Although the designs are presented here, the interactive storyboard is accessible by following the instructions presented here:
 
-1. From the SSCTE inventory menu (seen when you enter the application), recognise the 'Trades' option has (3) notifications opened. ![Inventory](http://i.imgur.com/0gvFrLu.png)
+1. From the SSCTE inventory menu (seen when you enter the application), recognise the 'Trades' option has (3) notifications opened. 
+
+![Inventory](http://i.imgur.com/0gvFrLu.png)
+
 2. Click on the 'Trades' tap on the header. From there you should be able to enter the trades tab. 
+
 ![](http://i.imgur.com/eYp6eKI.png)
-3. Click on the first trade, between yourself and Barack Obama. ![](http://i.imgur.com/98LlMVk.png)
-4. You can recognise that Barack Obama has started a counteroffer - putting his Black Lotus up for trade with your Donkey Kong. For now, simply accept the offer. ![](http://i.imgur.com/IC6vo6g.png)
-5. You are sent back to the main trading page. You can see that the trade was accepted to the date specified. Click on the trade again to see the result. ![](http://i.imgur.com/FIU9MzN.png)
+
+3. Click on the first trade, between yourself and Barack Obama. 
+
+![](http://i.imgur.com/98LlMVk.png)
+
+4. You can recognise that Barack Obama has started a counteroffer - putting his Black Lotus up for trade with your Donkey Kong. For now, simply accept the offer. 
+
+![](http://i.imgur.com/IC6vo6g.png)
+
+5. You are sent back to the main trading page. You can see that the trade was accepted to the date specified. Click on the trade again to see the result. 
+
+![](http://i.imgur.com/FIU9MzN.png)
+
 6. You can recognise that the trade is accepted between the two cards. Also, any actions have also been disabled on this page. Press back to return to the trade menu.
 
 
