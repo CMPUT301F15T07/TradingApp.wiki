@@ -1,6 +1,7 @@
 ###IProject Actors:
 	Cards
 	Inventory
+	Trade
 	Users -> User, Friends, Borrower, Owner
 	Profile
 	Photograph
@@ -8,9 +9,10 @@
 	Email
 	Config
 
+
 ###Inventory
 
-    public void testUS010101(){
+public void testUS010101(){
 	Inventory inventory = new Inventory();
 
 	//User case	US01.01.01
@@ -84,17 +86,22 @@
 		1) User clicks the card to view it, clicks edit and then remove card
 		2) The system confims revoval of card with a prompt
 		3) The user confirms
-		7) The card is no long viewable to the user from the inventory view
+		4) The card is no long viewable to the user from the inventory view
 			now and is no longer viewable to friends
+
+	Exceptions:
+
+		4.1) Other users have downloaded cards offline 
+		4.2) Those cards are removed as soon as the other user is online
 	*/
 
 	
 	inventory.removeCard("Charizard");
 	assertEquals(inventory.size(),0);
 
-    }
+}
 
-    public void testUS010401{
+public void testUS010401{
 
 	//User case	US01.04.01
 	//User edits card info
@@ -121,6 +128,11 @@
 		7) The edited card is viewable to the user from the inventory view
 			now and is also viewable (if the user made it viewable)
 			friends.
+
+		Exceptions:
+
+		7.1) Other users have downloaded cards offline 
+		7.2) Card info is updated as soon as teh other users are online
 	*/
 
 	//The user creates a card
@@ -167,11 +179,11 @@
 	assertEquals(newtradable, card.isTradable());
 	assertEquals(newcomments, card.getComments());
 
-    }
+}
 
 
 
-    public void testUS010601(){
+public void testUS010601(){
 
 	//user case US01.06.01
 	//The user has the ability to choose from
@@ -200,6 +212,11 @@
 		7) The edited/new card is viewable to the user from the inventory view
 			now and is also viewable (if the user made it viewable)
 			friends.
+
+		Exceptions:
+
+		7.1) Other users have downloaded cards offline 
+		7.2) Card info is updated as soon as teh other users are online
 	*/
 
 	Card card = new Card();
@@ -208,7 +225,7 @@
 	ArrayList<String> releventcatagories = new ArrayList<String>("Magic The Gathering","Pokemon","YuGiOh","Digimon","Sports","Steam Trading Card",
 												"Neopets", "Amiibo Cards", "Shrek Trading Cards", "MISC");
 	assertEquals(releventcatagories, card.getRelevantCatagories());
-    }
+}
 
 -----------
 
@@ -236,14 +253,14 @@
 		   there are no similar names will show blank list
 	*/
 
-    void testUS02.01.01() {
+void testUS02.01.01() {
 	userList users = loadFromStorage();
 	users.add(user1);
 	users.add(user2);
 	users.add(johnCena);
 	assertEquals(johnCena,users.search("johnCena");
 	assertEquals([user1,user2],users.search("user"));
-   }
+}
 
 //User needs to add other user into friends list
 //Can be done by searching a username
@@ -267,12 +284,12 @@
 		   list
 	*/
 
-    void testUS02.02.01() {
+void testUS02.02.01() {
 	user johnCena = new user();
 	user user1 = new user();
 	johnCena.addFriend(user1);
 	assertEquals(user1,johnCena.getFriend("user1"));
-    }
+}
 
 //User needs to remove another user from his friends list
 //Can be done by searching user in friend list and then pressing
@@ -292,7 +309,7 @@
 		3) user will then click friend that will be removed
 */
 
-    void testUS02.03.01() {
+void testUS02.03.01() {
 	user user1 = new user();
 	user johnCena = new user();
 	user user2 = new user();
@@ -301,7 +318,7 @@
 
 	user1.remove(johnCena);
 	assertEquals(NULL, user1.friends.getFriend("johnCena");
-    }
+}
 
 //User will  have contact information (Name) and his city
 //Will be displayed in profile
@@ -322,7 +339,7 @@
 		4) Will go to friends profile
 	*/
 
-    void testUS02.04.01() {
+void testUS02.04.01() {
 	user johnCena = new user("The Heavyweight Champion","WWE RAW");
 	assertEquals("The Heavyweight Champion",johnCena.getName());
 	assertEquals("WWE RAW", johnCena.getCity());
@@ -330,7 +347,7 @@
 	johnCena.setCity("Tampa, Florida, U.S.")
 	assertEquals("John Felix Anthony Cena",johnCena.getName());
 	assertEquals("Tampa, Florida, U.S.", johnCena.getCity());
-    }
+}
 
 //User will get friends contact information and the city
 //This will be displayed on firends profile page
@@ -350,7 +367,7 @@
 		4) Profile we'll be updated with changes
 	*/
 
-    void testUS2.05.01() {
+void testUS2.05.01() {
 	user user1 = new user();
 	user johnCena = new user("The Heavyweight Champion","WWE RAW");
 	user user2 = new user();
@@ -359,11 +376,11 @@
 
 	assertEquals("The Heavyweight Champion",user1.getFriend("johnCena").getName);
 	assertEquals("WWE RAW", user1.getFriend("johnCena").getCity);
-    }
+}
 
 -----------
-###Browse and Search Inventories of Friends
-//Use Case Name :Browse and Search Inventories of Friends
+
+###Use Case Name :Browse and Search Inventories of Friends
 //Participating Actors: Main User, User's Friends
 //Goal: Main User can get thier friends' inventory and then search by text or category
 //Trigger: Main User browses friends' inventory
@@ -380,10 +397,9 @@
 // 5.) User can select card from search results to display it
 
 
-
 Helper Functions:
 
-    User GetMockUser(){
+User GetMockUser(){
 	User user = new User("Snape", "Hogwartz");
 	String name = "Black Lotus";
 	Integer quantity = 2;
@@ -402,56 +418,56 @@ Helper Functions:
 	inventory.addCard(timeWalk);
 	user.addInventory(inventory);
 	return user;
-    }
+}
 
-    User GetMockFriend(){
+User GetMockFriend(){
 	User user = GetMockUser();
 	user.changeUsername("Harry Potter");
 	return user;
-    }
+}
 
 US03.01.01
 //The User opens a friends' profile and then opens thier inventory
 //The User can then browse the friends' cards
 
-    void testUS030101(){
+void testUS030101(){
 	User myuser = GetMockUser();
 	String myTestFriendName = "Harry Potter";
 	User myTestFriend = GetMockFriend();
 	myuser.friends.add(myTestFriend);
 	User friend = myuser.friends.getFriend(myTestFriendName);
 	Inventory friendInventory = friend.getInventory();
-    }
+}
 
 US03.01.02
 //The User has thier friends profile
 //The User searches thier friends profile by category
 
-    void testUS030102(){
+void testUS030102(){
 	User friend = GetMockFriend();
 	Inventory friendInventory = friend.getInventory();
 	String searchCategory = "Magic The Gathering";
 	List<Card> results = friendInventory.searchByCategory(searchCategory);
 	//serach results shownn to user
-    }
+}
 
 US03.01.03
 //The User has thier friends profile
 //The User searches thier friends profile by text
 
-    void testUS030102(){
+void testUS030102(){
 	User friend = GetMockFriend();
 	Inventory friendInventory = friend.getInventory();
 	String searchQuery = "Black Lotus";
 	List<Card> results = friendInventory.searchByText(searchQuery);
 	//serach results shownn to user
-    }
+}
 
 US03.02.01
 //The Owner Has Publicly Available Items
 //The Owner's Friends Can Browse Those Items
 
-    void testUS030201(){
+void testUS030201(){
 	User owner = GetMockUser();
 	Inventory inventory = owner.getInventory();
 	Card publicCard = inventory.searchByText("Black Lotus");
@@ -465,17 +481,55 @@ US03.02.01
 	List<Card> ownerCards = ownerInventory.searchByText("*");
 	assertEqual(ownerCards.get(0), publicCard);
 	assertEqual(ownerCards.get(1), null); //we should only get the public card
-    }
+}
 
 -----
 
 ###Trade With Friends:
 
+//Use Case Name: A Borrower trades with a friend
+//Participating Actors: Borrower, Owner, Inventory, Trade
+//Goal: A borrower can trade 0 to many cards for 0 to many cards that are owned by the
+	borrowers friend. The friend can either accept or decline the trade.
+//Trigger: Borrower clicks the trade button to initiate a trade with a friend.
+//Precondition: Borrower has a friend in which the borrower can trade with.
+//Postcondition: Borrower has sent the trade request to the borrower’s friend
+	and the friend has accepted the trade.
+//Related User Stories: US04.01.01 - US04.07.01
+
+//Basic Flow
+// 1)Borrower click the trade button and chooses a friend to trade with.
+// 2)Borrower adds and removes 0 to many cards that they are willing to trade.
+// 3)Borrower adds and removes 0 to many cards that they want from their friend.
+// 4)Borrower presses the send trade button to send the trade notification,
+     to their friend.
+// 5)Owner gets the trade notification and opens it up.
+// 6)Owner accepts trade.
+// 7)Email opens up for the owner.
+// 7)Owner adds comments to send to the borrower telling that person how 
+     they will be able to go about doing the trade. 
+// 8)An email is sent to the Owner and the Borrower with the trade information.
+
+//Exceptions
+// 2) User decides to stop the trade.
+// 2.1) User presses the back button. The state will not be saved.
+// 2.2) The system exits the use case
+// 3) User decides to stop the trade.
+// 3.1) User presses the back button. The state will not be saved.
+// 3.2) The system exits the use case
+// 6.1) Owner presses the decline button to decline the trade
+// 6.1.1) The app will remove the notification and save the trade in the
+	  trades list.
+// 6.1.2) The system will exit the use case.
+// 6.2) Owner presses the counter offer button to offer another trade
+// 6.2.1) System resets to step 2, except the Owner will become the Borrower
+	  and the Borrower will become the Owner.
+
 // US04.01.01
 // Borrower wants to trade a card with the owner.
 // Send a trade request to an owner of a card and check if the owner has that request.
 
-    void testUS04.01.01 () {
+void testUS040101 () {
 	User borrower = new User(currentUser.Name, “Canada”);
 	User owner = new User(“Mr. Bean”, “Canada”);
 
@@ -488,12 +542,12 @@ US03.02.01
 	trade.sendTrade(owner);
 	trade.setNotification(owner);
 	assertTrue(owner.getTrades().hasTrade(trade));
-    }
+}
 
 // US04.02.01
 // Test to see if the owner has a trade notification.
 
-    void testUS04.02.01 () {
+void testUS040201 () {
 	User borrower = new User(currentUser.Name, “Canada”);
 	User owner = new User(“Mr. Bean”, “Canada”);
 
@@ -507,12 +561,12 @@ US03.02.01
 	trade.setNotification(owner);
 	
 	assertTrue(owner.getNotifications().contains(trade.setNotification(owner)));
-    }
+}
 
 // US04.03.01
 // Owner can accept of decline notification.
 
-    void testUS04.03.01 () {
+void testUS040301 () {
 	User borrower = new User(currentUser.Name, “Canada”);
 	User owner = new User(“Mr. Bean”, “Canada”);
 
@@ -537,12 +591,12 @@ US03.02.01
 
 	//Owner clicks the decline button
 	assertFalse(trade2.status() == “DECLINED”);
-    }
+}
 
 // US04.04.01
 // Owner can set a counter offer if the owner declines a trade
 
-    void testUS04.04.01 () {
+void testUS040401 () {
 	User borrower = new User(currentUser.Name, “Canada”);
 	User owner = new User(“Mr. Bean”, “Canada”);
 
@@ -567,12 +621,12 @@ US03.02.01
 	}
 
 	assertTrue(borrower.getNotifications().contains(trade2.setNotification(borrower)));
-    }
+}
 
 // US04.05.01
 // The user or borrower can edit the trade or counter-trade.
 
-    void testUS04.05.01 () {
+void testUS040501 () {
 	User borrower = new User(currentUser.Name, “Canada”);
 	User owner = new User(“Mr. Bean”, “Canada”);
 
@@ -608,12 +662,12 @@ US03.02.01
 		trade2.sendTrade(owner);
 		trade2.setNotification(borrower);
 	}
-    }
+}
 
 // US04.06.01
 // The borrower can delete the trade or counter-trade.
 
-    void testUS04.06.01() {
+void testUS040601() {
 	User borrower = new User(currentUser.Name, “Canada”);
 	User owner = new User(“Mr. Bean”, “Canada”);
 
@@ -654,13 +708,13 @@ US03.02.01
 	trade2.destructor();
 
 	assertNull(trade2);
-    }
+}
 
 // US04.07.01
 // If the owner of a trade accepts, both parties are email relevant trace information,
 // as well as the owner will supply comments for how to continue with the trade.
 
-    void testUS04.07.01 () {
+void testUS040701 () {
 	User borrower = new User(currentUser.Name, “Canada”);
 	User owner = new User(“Mr. Bean”, “Canada”);
 
@@ -685,12 +739,35 @@ US03.02.01
 	assertNotNull(extraComments);
 	assertEquals(emailOwner.status() ,“SENT”);
 	assertEquals(emailBorrower.status(), “SENT”);
-    }
+}
+
+###Trade With Friends:
+
+//Use Case Name: Users List Of Trades
+//Participating Actors: User, Trade
+//Goal: The user can view a list of their trades and check to see if they
+	were a borrower or an owner in each trade.
+//Trigger: User clicks the trades menu option
+//Precondition: User is in the main menu
+//Postcondition: User has a list of trades
+	and the friend has accepted the trade.
+//Related User Stories: US04.08.01 - US04.09.01
+
+//Basic Flow
+// 1) User clicks the trade menu option
+// 2) A scrollable list of trades opens.
+// 3) User selects a trade that they were in.
+// 4) User checks to see if they were a borrower or an owner in that trade
+// 5) User exits the current trade
+
+//Exceptions
+// 5) User presses the back button
+// 5.1) The list of trades will be closed and the use case will be exited.
 
 // US04.08.01
 // Owners and Borrowers can view all past trades with themselves.
 
-    void testUS04.08.01 () {
+void testUS040801 () {
 	User borrower = new User(currentUser.Name, “Canada”);
 	User owner = new User(“Mr. Bean”, “Canada”);
 
@@ -711,13 +788,13 @@ US03.02.01
 	assertTrue(ownerTrades.contains(trade2));
 	assertTrue(borrowerTrades.contains(trade1));
 	assertTrue(borrowerTrades.contains(trade2));
-    }
+}
 
 // US04.09.01
 // Owners and Borrowers can view all past trades with themselves as
 // either a borrower or an owner.
 
-    void testUS04.09.01 () {
+void testUS040901 () {
 	User user1 = new User(currentUser.Name, “Canada”);
 	User user2 = new User(“Mr. Bean”, “Canada”);
 
@@ -743,10 +820,10 @@ US03.02.01
 	assertTrue(!user2Trades.get(trade2).isBorrower()); //make sure user 2 doesnt borrow trade 2
 
 	//Viewing trades and separating them will be done in UI.
-    }
+}
 
-###Photo Upload and Deletion
-//Use Case Name: User uploads and deletes photos of their cards
+
+###Use Case Name: User uploads and deletes photos of their cards
 //Participating Actors: Owner, Other Users
 //Goal: User can upload and delete pictures of cards they can own.
 //Trigger: User selects edit photos on a card in thier inventory
@@ -764,18 +841,18 @@ US03.02.01
 // 7.) Image(s) removed can no longer be seen by Owner or Other Users
 
 //Exceptions
-// 3.) If image is over 65536 bytes
-// 3.1.) System displays an error describing limitation
-// 3.2.) System returns to step 3
-// 7.) Other Users have deleted image downloaded locally (See US06.05.01, US09.03.01, and US10.01.01)
-// 7.1) Locally downloaded copies of an image on Other User's devices are deleted once they reconnect to the service if they were offline.
+// 3.1.) If image is over 65536 bytes
+// 3.2.) System displays an error describing limitation
+// 3.3.) System returns to step 3
+// 7.1.) Other Users have deleted image downloaded locally (See US06.05.01, US09.03.01, and US10.01.01)
+// 7.2.) Locally downloaded copies of an image on Other User's devices are deleted once they reconnect to the service if they were offline.
  
 
 
 US06.01.01
 //Claimant attaches photograph to an item
 
-    void testUS030201(){
+void testUS030201(){
 	String name = "Charizard";
 	Integer quantity = 2;
 	Quality quality = new Quality(73);
@@ -794,13 +871,13 @@ US06.01.01
 	List<Image> cardImages = card.getImages();
 	assertTrue(cardImages.contains(firstImage));
 	assertTrue(cardImages.contains(secondImage));
-    }
+}
 
 US06.02.01
 //Owner has an Item
 //Owner gets photos attached to items
 
-    void testUS060201(){
+void testUS060201(){
 	String name = "Charizard";
 	Integer quantity = 2;
 	Quality quality = new Quality(73);
@@ -820,13 +897,13 @@ US06.02.01
 	List<Image> cardImages = card.getImages();
 	assertTrue(cardImages.contains(firstImage));
 	assertTrue(cardImages.contains(secondImage));
-    }
+}
 
 US06.03.01
 //User has an Item
 //User deletes image from item
 
-    void testUS060301(){
+void testUS060301(){
 	String name = "Charizard";
 	Integer quantity = 2;
 	Quality quality = new Quality(73);
@@ -850,13 +927,13 @@ US06.03.01
 	List<Image> cardImages = card.getImages();
 	assertTrue(!cardImages.contains(firstImage));
 	assertTrue(cardImages.contains(secondImage));
-    }
+}
 
 US06.04.01
 //User adds an Image larger than 65536 bytes
 //Card notifies that it cannot add a image file of that size
 
-    void testUS060401{
+void testUS060401{
 	Boolean exceptionThrown = false;
 	Image image = new Image("largeImageUrl");
 	try {
@@ -875,10 +952,10 @@ US06.04.01
 		exceptionThrown = true;
 	}
 	assertTrue(exceptionThrown);
-    }
+}
 
-###Downloading Specific Images
-//Use Case Name: Downloading Specific Images
+
+###Use Case Name: Downloading Specific Images
 //Participating Actors: Borrower, Owner
 //Goal: Borrower can select specific images to download even if they have downloads disabled
 //Trigger: Borrower is browsing through a photo album of a Owner's card
@@ -897,15 +974,14 @@ US06.05.01
 //Borrower has photo downloads disabled
 //Borrower manually downloads item images
 
-    void testUS600501{
+void testUS600501{
 	User user = GetMockUser();
 	Inventory inventory = owner.getInventory();
 	Card card = inventory.searchByText("Black Lotus");
 	List<Image> images = card.getImages();
 	//saveLocalResource(int ownerHashCode, string key, object value);
 	saveLocalResource(card.hashCode, "images", images); 
-    }
-
+}
 
 
 
@@ -914,9 +990,32 @@ US06.05.01
 
 ###OFFLINE BEHAVIOURS
 //User Case US09.01.01
-    public void testUS090101{
-    //User wants to make changes to inventory while offline and have changes
-    //save to server automatically when connection is restored
+public void testUS090101{
+//User wants to make changes to inventory while offline and have changes
+//save to server automatically when connection is restored
+
+	/*
+	Actors: User, Cards, Inventory, System
+	Goal: Make changes to user inventory while offline
+	Trigger:  User edits inventory items identically to the online procedure.
+	Precondition:  User is offline. User has an item they want to edit.
+	Postcondition:  Edited item is viewable once connection has been re-established.
+
+	Basic Flow:
+		
+		1) User clicks add button from inventory view
+		2) View appears with empty fields to enter info about the card
+		3) User enters the info they have about the card (and possibly multiple photos)
+		4) User reviews info and clicks "accept"
+		5) The system creates a new card with the info provided locally
+		6) The system adds the new card to the Inventory associated
+			with the user locally
+		7) The system re-establishes connection to server
+		8) The system updates user profile to the server
+		9) The card is viewable to the user from the inventory view
+			now and is also viewable (if the user made it viewable)
+			to friends.
+	*/
 
 	//System cannot contact server
 	Boolean connection_established = Boolean.FALSE;
@@ -937,11 +1036,30 @@ US06.05.01
 
 	Profile profile2 = loadFromExternal("users_profile");
 	assertEquals(profile, profile2);
-    }
+}
 
 //User Case US09.02.01
-    public void testUS090201{
-    //User wants to propose trades offline, once connectivity reseumes the trades will be established
+public void testUS090201{
+//User wants to propose trades offline, once connectivity reseumes the trades will be established
+
+	/*
+	Actors: User, Inventory, System, friend
+	Goal: propose trade to friend while offline and have it appear when connection is re-established
+	Trigger:  User clicks the new trade button while offline.
+	Precondition:  User has a trade they wish to make and is offline
+	Postcondition:  New trade is viewable by user and friend when connection is re-established
+
+	Basic Flow:
+		
+		1) User clicks trade button on their friends inventory
+		2) View appears with empty fields to enter about the trade
+		3) User enters the info they wish to propose in the trade
+		4) User reviews info and clicks "accept"
+		5) The system creates a new trade locally with the info provided
+		6) The system updates the server with the trade when connection is re-established
+		7) The friend is notified that a trade has been proposed.
+		8) the user and the friend can see the trade
+	*/
 
 	//System cannot contact server
 	Boolean connection_established = Boolean.FALSE;
@@ -968,11 +1086,28 @@ US06.05.01
 
 	//User 2 sees the newly proposed trade
 	assertTrue(user2.hasTrade(trade.id()));
-    }
+}
 
 //User Case US09.03.01
-    public void testUS090301{
-    //User opens up friends inventories that has been previously opened while offline
+public void testUS090301{
+//User opens up friends inventories that has been previously opened while offline
+
+	/*
+	Actors: User, Inventory, System, friend
+	Goal: while offline, user can view friends inventories that have previously been viewed
+	Trigger:  User clicks on friends ivnentory while offline
+	Precondition:  User is offline
+	Postcondition:  user can view friends inventory while offline.
+
+	Basic Flow:
+		
+		1) User clicks to view frieneds inventory
+		2) System saves a copy of friends profile locally
+		3) User loses connection with server
+		4) User clicks to view friends profile again
+		5) The system retrieves cached version of users profile
+		6) User can browse friends profile.
+	*/
 	
 	//User browses friends inventory as per User Case US03.01.01
 	User user1 = new User();
@@ -989,12 +1124,12 @@ US06.05.01
 	Inventory friends_cached_inventory = loadFromCache(user2.getName());
 
 	assertEquals(friends_inventory, friends_cached_inventory);
-    }
+}
 
 
-###Configuration
 
-    public void testUS010101(){
+
+public void testUS010101(){
 
 	//User case	US10.01.01
 	// User configs the app not to download photos of cards 
@@ -1011,7 +1146,8 @@ US06.05.01
 		1) User navigates to config/settings tabs
 		2) System shows changable settings
 		3) User toggles "download Photos" toggle to off
-		4) Theapp no longer downloads photos for viewing
+		4) The app no longer downloads photos for viewing
+		5) The app deletes all offline images
 	
 	*/
 
@@ -1028,10 +1164,10 @@ US06.05.01
 
 	assertFalse(config.imagesDowloadable());
 
-    }
+}
 
 
-    public void testUS010101(){
+public void testUS010101(){
 
 	//User case	US10.02.01
 	//User configs thier profile settings
@@ -1048,7 +1184,12 @@ US06.05.01
 		1) User navigates to config/settings tabs
 		2) System shows changable settings
 		3) User selects profile settings
-		4) The app changes profile settings and its viewable  
+		4) The app changes profile settings and its viewable
+
+	Exceptions:
+
+		4.1) Other users have downloaded friends profiles for off line viewing
+		4.1) The system updates offline info as soon as the other users are online.
 	
 	*/
 
@@ -1065,4 +1206,4 @@ US06.05.01
 	assertEquals("Ruby Rose", user.getName);
 	assertEquals("beacon", user.getLocation);
 
-    }
+}
