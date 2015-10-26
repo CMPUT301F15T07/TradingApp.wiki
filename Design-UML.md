@@ -1,0 +1,1 @@
+![](https://github.com/CMPUT301F15T07/TradingApp/blob/master/docs/SSCTE%20UML.jpeg)
