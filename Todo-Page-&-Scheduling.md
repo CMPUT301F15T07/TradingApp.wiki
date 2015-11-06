@@ -16,7 +16,7 @@
 | Edit card in inventory, permanence   |       |       |       |      |      |       |
 | Add card image, album to media       |       |       |       |      |      |       |
 | Edit system config, permanence       |       |       |       |      |      |       |
-| Complete JUNIT tests and GUI tests   |       |       |       |      |      |       |
+| Complete JUNIT tests and GUI tests   |       |       |       |      |   P  |       |
 
 ## Users can sign into server? (elastisearch) and upload profile information to server as well as cards. Persistent across devices.
 
