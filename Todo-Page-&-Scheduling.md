@@ -42,7 +42,7 @@
 | Finish UI for friends inventory      |   P   |       |       |      |      |       |
 | Finish UI for friends item           |   P   |       |       |      |      |       |
 | Sync friends' data, permanence       |       |       |       |      |      |       |
-| Complete JUNIT tests and GUI tests   |       |       |       |      |      |       |
+| Complete JUNIT tests and GUI tests   |       |       |   P   |      |      |       |
 
 ## Users can make, accept, decline, and counter offer trades. also view current and past trades
 
