@@ -10,8 +10,8 @@
 
 ## Timeline:
 
-1. October 19, 2 Weeks, finished UML and first milestone. 
-2. October 26, 1 Week, fairly simple, just serialization.
-3. November 2, 2 Weeks, backend not too bad, but lots of UI work
-4. November 16, 2 Weeks, lengthy, but during reading break...
+1. November 13, finished UML and first milestone. 
+2. November 16, fairly simple, just serialization.
+3. November 23 backend not too bad, but lots of UI work
+4. November 30, 2 Weeks, lengthy, but during reading break...
 5. November 30, 2 Weeks, 2 weeks of polish, update, and integration
